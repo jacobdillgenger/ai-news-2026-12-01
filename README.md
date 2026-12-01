@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **54** digests · **359** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **55** digests · **373** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:18 | 14 | [2026-12-01_2018.md](2026-12-01_2018.md) | AtlasEdge Secures €150M Financing Facility to Expand Vienna Campus |
 | 19:50 | 10 | [2026-12-01_1950.md](2026-12-01_1950.md) | AI models for crisis management |
 | 19:29 | 12 | [2026-12-01_1929.md](2026-12-01_1929.md) | As AI attackers gain speed, the traditional patch cycle faces a new reality |
 | 19:04 | 10 | [2026-12-01_1904.md](2026-12-01_1904.md) | Sam Altman Says He’s Deeply Concerned AI Is Progressing Too Fast |
