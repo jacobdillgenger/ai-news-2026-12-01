@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **37** digests · **171** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **38** digests · **179** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:59 | 8 | [2026-12-01_1359.md](2026-12-01_1359.md) | Минцифры предлагает отключать домены в Рунете за три часа по требованию силовиков |
 | 13:42 | 9 | [2026-12-01_1342.md](2026-12-01_1342.md) | Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while… |
 | 13:26 | 3 | [2026-12-01_1326.md](2026-12-01_1326.md) | Canada suspects cyber-attack on public services was AI-enabled |
 | 13:09 | 10 | [2026-12-01_1309.md](2026-12-01_1309.md) | 7 End-of-Year Takeaways on AI Chatbot Development in 2026 |
