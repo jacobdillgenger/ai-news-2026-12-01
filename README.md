@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **12** digests · **23** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **13** digests · **25** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 04:42 | 2 | [2026-12-01_0442.md](2026-12-01_0442.md) | At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self… |
 | 04:13 | 2 | [2026-12-01_0413.md](2026-12-01_0413.md) | Will big AI regret its big Maga bet? – podcast |
 | 03:50 | 2 | [2026-12-01_0350.md](2026-12-01_0350.md) | LG Electronics Previews Bipedal CLOiD Ahead of CES 2027 Press Event |
 | 03:23 | 1 | [2026-12-01_0323.md](2026-12-01_0323.md) | FBI Launches Countershift to Defend Against Automated Intrusions |
