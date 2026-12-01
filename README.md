@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **33** digests · **141** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **34** digests · **149** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:43 | 8 | [2026-12-01_1243.md](2026-12-01_1243.md) | NVIDIA's 'Kyber Galaxy' GPUs are designed for Elon Musk's orbiting AI data centers |
 | 12:20 | 15 | [2026-12-01_1220.md](2026-12-01_1220.md) | Cerebras, NVIDIA Partner to Accelerate Agentic AI Inference |
 | 11:56 | 15 | [2026-12-01_1156.md](2026-12-01_1156.md) | Gemini Neon Wins over Developers as Claude Comes Under Fire |
 | 11:27 | 11 | [2026-12-01_1127.md](2026-12-01_1127.md) | Zu leistungsstark: Anthropic verschiebt neue Frontier-Modelle um 6 Wochen |
