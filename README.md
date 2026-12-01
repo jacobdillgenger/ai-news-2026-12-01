@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **14** digests · **29** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **15** digests · **30** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:30 | 1 | [2026-12-01_0530.md](2026-12-01_0530.md) | Au Canada, le gouvernement dit avoir été victime d’une cyberattaque menée avec l’aide de… |
 | 05:09 | 4 | [2026-12-01_0509.md](2026-12-01_0509.md) | Nvidia : les tribulations d’une entreprise au cœur de l’IA |
 | 04:42 | 2 | [2026-12-01_0442.md](2026-12-01_0442.md) | At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self… |
 | 04:13 | 2 | [2026-12-01_0413.md](2026-12-01_0413.md) | Will big AI regret its big Maga bet? – podcast |
