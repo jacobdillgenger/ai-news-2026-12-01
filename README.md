@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **29** digests · **96** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **30** digests · **100** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:04 | 4 | [2026-12-01_1104.md](2026-12-01_1104.md) | Nvidia and others unveil plans for AI factory build-out in Israel |
 | 10:48 | 5 | [2026-12-01_1048.md](2026-12-01_1048.md) | Anthropic-KI findet theoretische Schwachstelle in Quanten-Verschlüsselung, OpenAI schotte… |
 | 10:25 | 11 | [2026-12-01_1025.md](2026-12-01_1025.md) | UK's Burnham warns the world is at an AI tipping point and the technology needs guardrails |
 | 09:57 | 4 | [2026-12-01_0957.md](2026-12-01_0957.md) | Anthropic says it has found theoretical weaknesses in encryption technology |
