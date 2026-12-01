@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **13** digests · **25** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **14** digests · **29** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:09 | 4 | [2026-12-01_0509.md](2026-12-01_0509.md) | Nvidia : les tribulations d’une entreprise au cœur de l’IA |
 | 04:42 | 2 | [2026-12-01_0442.md](2026-12-01_0442.md) | At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self… |
 | 04:13 | 2 | [2026-12-01_0413.md](2026-12-01_0413.md) | Will big AI regret its big Maga bet? – podcast |
 | 03:50 | 2 | [2026-12-01_0350.md](2026-12-01_0350.md) | LG Electronics Previews Bipedal CLOiD Ahead of CES 2027 Press Event |
