@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **51** digests · **327** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **52** digests · **337** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:04 | 10 | [2026-12-01_1904.md](2026-12-01_1904.md) | Sam Altman Says He’s Deeply Concerned AI Is Progressing Too Fast |
 | 18:46 | 15 | [2026-12-01_1846.md](2026-12-01_1846.md) | AWS adds open-weight AI model Ergo for agentic coding and complex workloads |
 | 18:22 | 15 | [2026-12-01_1822.md](2026-12-01_1822.md) | Carney says data compromised in Canadian cyberattack, warns of growing AI national securi… |
 | 18:02 | 7 | [2026-12-01_1802.md](2026-12-01_1802.md) | CellGemma: Predicting cell responses to help accelerate cancer research |
