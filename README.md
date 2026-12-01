@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **4** digests · **8** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **5** digests · **12** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 01:24 | 4 | [2026-12-01_0124.md](2026-12-01_0124.md) | Anthropic ha desvelado su hallazgo: Claude ha descubierto un ataque teórico contra los fu… |
 | 01:09 | 1 | [2026-12-01_0109.md](2026-12-01_0109.md) | How gaming chip maker Nvidia became an AI giant worth trillions – in charts |
 | 00:52 | 2 | [2026-12-01_0052.md](2026-12-01_0052.md) | AI Pricing Platform Used by Major Gas Stations Sued for Alleged Price Fixing |
 | 00:22 | 2 | [2026-12-01_0022.md](2026-12-01_0022.md) | From copilots to autonomous agents: HPE and Deliverance AI build in governance |
