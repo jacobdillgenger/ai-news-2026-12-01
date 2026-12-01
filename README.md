@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **50** digests · **312** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **51** digests · **327** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:46 | 15 | [2026-12-01_1846.md](2026-12-01_1846.md) | AWS adds open-weight AI model Ergo for agentic coding and complex workloads |
 | 18:22 | 15 | [2026-12-01_1822.md](2026-12-01_1822.md) | Carney says data compromised in Canadian cyberattack, warns of growing AI national securi… |
 | 18:02 | 7 | [2026-12-01_1802.md](2026-12-01_1802.md) | CellGemma: Predicting cell responses to help accelerate cancer research |
 | 17:45 | 11 | [2026-12-01_1745.md](2026-12-01_1745.md) | Did the New York Times Just Accidentally Publish an AI-Generated Article? |
