@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **6** digests · **13** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **7** digests · **15** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 02:17 | 2 | [2026-12-01_0217.md](2026-12-01_0217.md) | IBM’s watsonx Orchestrate and AWS aim to move AI agents from pilots into production |
 | 01:51 | 1 | [2026-12-01_0151.md](2026-12-01_0151.md) | Don’t Be Like Ro Khanna |
 | 01:24 | 4 | [2026-12-01_0124.md](2026-12-01_0124.md) | Anthropic ha desvelado su hallazgo: Claude ha descubierto un ataque teórico contra los fu… |
 | 01:09 | 1 | [2026-12-01_0109.md](2026-12-01_0109.md) | How gaming chip maker Nvidia became an AI giant worth trillions – in charts |
