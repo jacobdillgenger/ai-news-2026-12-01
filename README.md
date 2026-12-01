@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **8** digests · **17** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **9** digests · **18** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 03:04 | 1 | [2026-12-01_0304.md](2026-12-01_0304.md) | Princeton scientists build a computer with living brain cells that could transform AI |
 | 02:46 | 2 | [2026-12-01_0246.md](2026-12-01_0246.md) | IA : Anthropic annonce ralentir de six semaines le rythme de développement de son nouveau… |
 | 02:17 | 2 | [2026-12-01_0217.md](2026-12-01_0217.md) | IBM’s watsonx Orchestrate and AWS aim to move AI agents from pilots into production |
 | 01:51 | 1 | [2026-12-01_0151.md](2026-12-01_0151.md) | Don’t Be Like Ro Khanna |
