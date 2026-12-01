@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **42** digests · **222** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **43** digests · **225** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 15:44 | 3 | [2026-12-01_1544.md](2026-12-01_1544.md) | Глава ИИ-подразделения Microsoft назвал опасными попытки Anthropic защитить чувства Claude |
 | 15:15 | 15 | [2026-12-01_1515.md](2026-12-01_1515.md) | Closed-Loop LLM Systems Add Words as Semantic Exploration Stalls |
 | 14:54 | 9 | [2026-12-01_1454.md](2026-12-01_1454.md) | David Fincher Considers Ending Career After Setting His Reputation on Fire By Embracing AI |
 | 14:36 | 4 | [2026-12-01_1436.md](2026-12-01_1436.md) | Programmieren ohne Code: Warum Microsofts Copilot-Chef jetzt Claude empfiehlt |
