@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **58** digests · **401** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **59** digests · **413** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:58 | 12 | [2026-12-01_2158.md](2026-12-01_2158.md) | Amazon представила Ergo — «одну из самых мощных в мире» ИИ-моделей с открытыми весами |
 | 21:33 | 9 | [2026-12-01_2133.md](2026-12-01_2133.md) | Индийский ИИ-стартап Rocket закроет платформу для создания приложений 31 декабря |
 | 21:07 | 11 | [2026-12-01_2107.md](2026-12-01_2107.md) | Amazon positioniert neues KI-Modell Ergo als US-Antwort auf Chinas offene Topmodelle |
 | 20:44 | 8 | [2026-12-01_2044.md](2026-12-01_2044.md) | Meta's AI glasses will soon integrate directly with some Mercedes-Benz vehicles |
