@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **25** digests · **72** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **26** digests · **76** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:34 | 4 | [2026-12-01_0934.md](2026-12-01_0934.md) | KI-Hacking: IT-Sicherheitsfirmen schicken Angriffsopfer weg |
 | 09:12 | 2 | [2026-12-01_0912.md](2026-12-01_0912.md) | Die Automatisierung automatisieren \| Schere. Stein. KI. |
 | 08:54 | 1 | [2026-12-01_0854.md](2026-12-01_0854.md) | Glownet: Netflix-KI macht aus 8-Bit-Material 4K-HDR |
 | 08:27 | 15 | [2026-12-01_0827.md](2026-12-01_0827.md) | Первый в мире автомобиль с электрическим обогревом передних боковых стёкол Lada Azimut уж… |
