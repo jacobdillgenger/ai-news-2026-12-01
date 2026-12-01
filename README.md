@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **23** digests · **69** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **24** digests · **70** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 08:54 | 1 | [2026-12-01_0854.md](2026-12-01_0854.md) | Glownet: Netflix-KI macht aus 8-Bit-Material 4K-HDR |
 | 08:27 | 15 | [2026-12-01_0827.md](2026-12-01_0827.md) | Первый в мире автомобиль с электрическим обогревом передних боковых стёкол Lada Azimut уж… |
 | 07:58 | 2 | [2026-12-01_0758.md](2026-12-01_0758.md) | Albatross: Autonome Militärdrohnen nutzen Aufwinde zur Reichweitenverlängerung |
 | 07:43 | 8 | [2026-12-01_0743.md](2026-12-01_0743.md) | 53 Finger und KI: Dieser Roboter spielt Klavier gegen einen menschlichen Pianisten |
