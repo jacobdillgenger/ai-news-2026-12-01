@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **9** digests · **18** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **10** digests · **19** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 03:23 | 1 | [2026-12-01_0323.md](2026-12-01_0323.md) | FBI Launches Countershift to Defend Against Automated Intrusions |
 | 03:04 | 1 | [2026-12-01_0304.md](2026-12-01_0304.md) | Princeton scientists build a computer with living brain cells that could transform AI |
 | 02:46 | 2 | [2026-12-01_0246.md](2026-12-01_0246.md) | IA : Anthropic annonce ralentir de six semaines le rythme de développement de son nouveau… |
 | 02:17 | 2 | [2026-12-01_0217.md](2026-12-01_0217.md) | IBM’s watsonx Orchestrate and AWS aim to move AI agents from pilots into production |
