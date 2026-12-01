@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **57** digests · **392** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **58** digests · **401** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:33 | 9 | [2026-12-01_2133.md](2026-12-01_2133.md) | Индийский ИИ-стартап Rocket закроет платформу для создания приложений 31 декабря |
 | 21:07 | 11 | [2026-12-01_2107.md](2026-12-01_2107.md) | Amazon positioniert neues KI-Modell Ergo als US-Antwort auf Chinas offene Topmodelle |
 | 20:44 | 8 | [2026-12-01_2044.md](2026-12-01_2044.md) | Meta's AI glasses will soon integrate directly with some Mercedes-Benz vehicles |
 | 20:18 | 14 | [2026-12-01_2018.md](2026-12-01_2018.md) | AtlasEdge Secures €150M Financing Facility to Expand Vienna Campus |
