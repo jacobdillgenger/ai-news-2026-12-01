@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **21** digests · **52** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **22** digests · **54** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:58 | 2 | [2026-12-01_0758.md](2026-12-01_0758.md) | Albatross: Autonome Militärdrohnen nutzen Aufwinde zur Reichweitenverlängerung |
 | 07:43 | 8 | [2026-12-01_0743.md](2026-12-01_0743.md) | 53 Finger und KI: Dieser Roboter spielt Klavier gegen einen menschlichen Pianisten |
 | 07:16 | 7 | [2026-12-01_0716.md](2026-12-01_0716.md) | Apple Alleges 481 Trade Secrets Stolen, Names OpenAI Hardware Chief In Filing |
 | 06:46 | 1 | [2026-12-01_0646.md](2026-12-01_0646.md) | \[Webinar Alert\] Inside Production Inference: The Engineering and Economics of Serving AI… |
