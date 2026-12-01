@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **35** digests · **159** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **36** digests · **162** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:26 | 3 | [2026-12-01_1326.md](2026-12-01_1326.md) | Canada suspects cyber-attack on public services was AI-enabled |
 | 13:09 | 10 | [2026-12-01_1309.md](2026-12-01_1309.md) | 7 End-of-Year Takeaways on AI Chatbot Development in 2026 |
 | 12:43 | 8 | [2026-12-01_1243.md](2026-12-01_1243.md) | NVIDIA's 'Kyber Galaxy' GPUs are designed for Elon Musk's orbiting AI data centers |
 | 12:20 | 15 | [2026-12-01_1220.md](2026-12-01_1220.md) | Cerebras, NVIDIA Partner to Accelerate Agentic AI Inference |
