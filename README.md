@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **44** digests · **238** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **45** digests · **253** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:34 | 15 | [2026-12-01_1634.md](2026-12-01_1634.md) | Google unter Druck: Die Suchmaschine soll offenbar zum persönlichen KI-Agenten werden |
 | 16:04 | 13 | [2026-12-01_1604.md](2026-12-01_1604.md) | Valve: Steam Next Fest abgesagt– weil es zu viele Spiele gibt |
 | 15:44 | 3 | [2026-12-01_1544.md](2026-12-01_1544.md) | Глава ИИ-подразделения Microsoft назвал опасными попытки Anthropic защитить чувства Claude |
 | 15:15 | 15 | [2026-12-01_1515.md](2026-12-01_1515.md) | Closed-Loop LLM Systems Add Words as Semantic Exploration Stalls |
