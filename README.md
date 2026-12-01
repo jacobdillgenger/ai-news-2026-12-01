@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **28** digests · **91** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **29** digests · **96** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 10:48 | 5 | [2026-12-01_1048.md](2026-12-01_1048.md) | Anthropic-KI findet theoretische Schwachstelle in Quanten-Verschlüsselung, OpenAI schotte… |
 | 10:25 | 11 | [2026-12-01_1025.md](2026-12-01_1025.md) | UK's Burnham warns the world is at an AI tipping point and the technology needs guardrails |
 | 09:57 | 4 | [2026-12-01_0957.md](2026-12-01_0957.md) | Anthropic says it has found theoretical weaknesses in encryption technology |
 | 09:34 | 4 | [2026-12-01_0934.md](2026-12-01_0934.md) | KI-Hacking: IT-Sicherheitsfirmen schicken Angriffsopfer weg |
