@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **32** digests · **126** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **33** digests · **141** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:20 | 15 | [2026-12-01_1220.md](2026-12-01_1220.md) | Cerebras, NVIDIA Partner to Accelerate Agentic AI Inference |
 | 11:56 | 15 | [2026-12-01_1156.md](2026-12-01_1156.md) | Gemini Neon Wins over Developers as Claude Comes Under Fire |
 | 11:27 | 11 | [2026-12-01_1127.md](2026-12-01_1127.md) | Zu leistungsstark: Anthropic verschiebt neue Frontier-Modelle um 6 Wochen |
 | 11:04 | 4 | [2026-12-01_1104.md](2026-12-01_1104.md) | Nvidia and others unveil plans for AI factory build-out in Israel |
