@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **39** digests · **194** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **40** digests · **198** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 14:36 | 4 | [2026-12-01_1436.md](2026-12-01_1436.md) | Programmieren ohne Code: Warum Microsofts Copilot-Chef jetzt Claude empfiehlt |
 | 14:18 | 15 | [2026-12-01_1418.md](2026-12-01_1418.md) | Enge Zusammenarbeit mit SpaceX: Nvidia will 2027 KI-Rechenzentren ins All schicken |
 | 13:59 | 8 | [2026-12-01_1359.md](2026-12-01_1359.md) | Минцифры предлагает отключать домены в Рунете за три часа по требованию силовиков |
 | 13:42 | 9 | [2026-12-01_1342.md](2026-12-01_1342.md) | Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while… |
