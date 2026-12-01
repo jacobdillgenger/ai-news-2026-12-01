@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **19** digests · **37** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **20** digests · **44** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:16 | 7 | [2026-12-01_0716.md](2026-12-01_0716.md) | Apple Alleges 481 Trade Secrets Stolen, Names OpenAI Hardware Chief In Filing |
 | 06:46 | 1 | [2026-12-01_0646.md](2026-12-01_0646.md) | \[Webinar Alert\] Inside Production Inference: The Engineering and Economics of Serving AI… |
 | 06:30 | 2 | [2026-12-01_0630.md](2026-12-01_0630.md) | Все изображения Samsung Galaxy S27 Ultra оказались неточными: инсайдер показал правильный… |
 | 06:14 | 3 | [2026-12-01_0614.md](2026-12-01_0614.md) | AMD Medusa Point: Viele neue Leaks und eine „Ryzen AIR 500“-Überraschung |
