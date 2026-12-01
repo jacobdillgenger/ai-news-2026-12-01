@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **46** digests · **268** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **47** digests · **279** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:20 | 11 | [2026-12-01_1720.md](2026-12-01_1720.md) | Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder |
 | 17:00 | 15 | [2026-12-01_1700.md](2026-12-01_1700.md) | World's first AI system-on-chip reduces startup time to 65.7 milliseconds |
 | 16:34 | 15 | [2026-12-01_1634.md](2026-12-01_1634.md) | Google unter Druck: Die Suchmaschine soll offenbar zum persönlichen KI-Agenten werden |
 | 16:04 | 13 | [2026-12-01_1604.md](2026-12-01_1604.md) | Valve: Steam Next Fest abgesagt– weil es zu viele Spiele gibt |
