@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **17** digests · **34** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **18** digests · **36** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:30 | 2 | [2026-12-01_0630.md](2026-12-01_0630.md) | Все изображения Samsung Galaxy S27 Ultra оказались неточными: инсайдер показал правильный… |
 | 06:14 | 3 | [2026-12-01_0614.md](2026-12-01_0614.md) | AMD Medusa Point: Viele neue Leaks und eine „Ryzen AIR 500“-Überraschung |
 | 05:50 | 1 | [2026-12-01_0550.md](2026-12-01_0550.md) | Comment Jensen Huang est devenu indispensable à Donald Trump |
 | 05:30 | 1 | [2026-12-01_0530.md](2026-12-01_0530.md) | Au Canada, le gouvernement dit avoir été victime d’une cyberattaque menée avec l’aide de… |
