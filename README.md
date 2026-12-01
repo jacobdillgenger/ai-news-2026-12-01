@@ -1,10 +1,11 @@
 # AI News · 1 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **41** digests · **207** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **42** digests · **222** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 15:15 | 15 | [2026-12-01_1515.md](2026-12-01_1515.md) | Closed-Loop LLM Systems Add Words as Semantic Exploration Stalls |
 | 14:54 | 9 | [2026-12-01_1454.md](2026-12-01_1454.md) | David Fincher Considers Ending Career After Setting His Reputation on Fire By Embracing AI |
 | 14:36 | 4 | [2026-12-01_1436.md](2026-12-01_1436.md) | Programmieren ohne Code: Warum Microsofts Copilot-Chef jetzt Claude empfiehlt |
 | 14:18 | 15 | [2026-12-01_1418.md](2026-12-01_1418.md) | Enge Zusammenarbeit mit SpaceX: Nvidia will 2027 KI-Rechenzentren ins All schicken |
